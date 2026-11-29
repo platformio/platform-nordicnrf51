@@ -35,7 +35,7 @@
       "owner": "platformio",
       "version": ">=1.60301.0,<1.80000.0",
       "optionalVersions": [
-        "~1.120301.0"
+        "~1.140201.0"
       ]
     },
     "framework-arduinonordicnrf5": {
@@ -48,7 +48,7 @@
       "type": "framework",
       "optional": true,
       "owner": "platformio",
-      "version": "~3.40402.0"
+      "version": "~3.40500.0"
     },
     "tool-sreccat": {
       "owner": "platformio",
@@ -75,7 +75,7 @@
     "tool-cmake": {
       "optional": true,
       "owner": "platformio",
-      "version": "~3.21.0"
+      "version": "~3.30.0"
     },
     "tool-dtc": {
       "optional": true,
